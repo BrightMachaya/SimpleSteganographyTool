@@ -1,0 +1,5 @@
+steganography_tool/
+├── main.py
+├── dependencies.py
+├── steganography.py
+└── gui.py
